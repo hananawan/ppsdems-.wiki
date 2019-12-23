@@ -1,0 +1,16 @@
+**Welcome to the ppsdems- wiki!**
+
+**Why we are doing this project?**
+It is the semester project for the subject PPSD.
+
+**OBJECTIVE:**
+The objective of doing this project is to work in groups on git-hub and to learn the git-hub community.
+
+**DESCRIPTION:**
+The project contains the two systems employee and contact management system. The two system provides the information about employee personal and factory related details.The **Employee management system** is about the factory or record related details of an employee. The functions of this system includes.Add , search , edit and delete an employee.
+      The second system gives the personal details of an employee. The function in this system includes Enter, edit , search and delete. It has an additional function like city search. Both system saves  the information of employee and gives you back the information you want.
+
+This document contains the details of our project.
+
+Thank you!
+
